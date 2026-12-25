@@ -25,6 +25,16 @@
 
 文字の表示には Google Fonts を使っているため、フォントを読み込むときに Google のサーバーへ接続します。
 
-## つくり
+## 技術スタック
+
+| 役割 | 使っているもの |
+| --- | --- |
+| 画面と操作 | HTML、CSS、JavaScript(フレームワークやライブラリなし) |
+| 影絵の描画、画像の作成 | Canvas 2D |
+| 鐘や灯りの音 | Web Audio API |
+| 途中経過の保存 | localStorage |
+| 画像の共有 | Web Share API(対応しているブラウザのみ) |
+| 書体 | Google Fonts の Kaisei Tokumin |
+| 公開 | GitHub Pages |
 
 `index.html` ひとつで動く静的なページです。データベースもビルドも要りません。手元で見るときは、ファイルをブラウザで開いてください。
